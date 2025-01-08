@@ -1,1 +1,1 @@
-# resturaunt_data_extraction
+# restaurant_data_extraction
